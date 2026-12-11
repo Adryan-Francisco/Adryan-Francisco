@@ -1,38 +1,25 @@
+
 <div align="center">
 
-<img
-  width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:000000,45:0F172A,100:2563EB&text=Adryan%20Francisco&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack%20%7C%20Backend&descSize=20&descAlignY=58&animation=fadeIn"
-  alt="Adryan Francisco"
-/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,50:0F172A,100:2563EB&text=Adryan%20Francisco&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Full%20Stack&descSize=20&descAlignY=58" alt="Adryan Francisco"/>
 
-<img
-  src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&width=820&lines=C%23+%7C+.NET+%7C+Node.js+%7C+TypeScript;React+%7C+Next.js+%7C+PostgreSQL+%7C+Docker;APIs+REST+%7C+SaaS+%7C+Integra%C3%A7%C3%B5es;Desenvolvendo+solu%C3%A7%C3%B5es+reais+para+produ%C3%A7%C3%A3o"
-  alt="Apresentação profissional"
-/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1500&color=3B82F6&center=true&vCenter=true&width=700&lines=C%23+%7C+.NET+%7C+Node.js+%7C+TypeScript;Backend+Development+%7C+APIs+%7C+SaaS;React+%7C+PostgreSQL+%7C+Docker" alt="Tecnologias"/>
 
 <br/>
 
-<a href="mailto:adryanfrancisco62@gmail.com">
-  <img
-    src="https://img.shields.io/badge/Email-2563EB?style=flat-square&logo=gmail&logoColor=white"
-    alt="Email"
-  />
-</a>
-
 <a href="https://www.linkedin.com/in/adryan-francisco">
-  <img
-    src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=flat-square&logo=linkedin&logoColor=white"
-    alt="LinkedIn"
-  />
+  <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://portfolio-adryanf.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfólio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/>
+</a>
+<a href="mailto:adryanfrancisco62@gmail.com">
+  <img src="https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
-<a href="https://portfolio-adryanf.vercel.app/">
-  <img
-    src="https://img.shields.io/badge/Portfólio-0F172A?style=flat-square&logo=vercel&logoColor=white"
-    alt="Portfólio"
-  />
-</a>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Adryan-Francisco&color=2563eb&style=flat-square&label=Profile+Views" alt="Profile Views"/>
 
 </div>
 
@@ -40,89 +27,17 @@
 
 ## Sobre mim
 
-Sou **Desenvolvedor Full Stack com foco em Backend** e estudante de **Análise e Desenvolvimento de Sistemas**.
+Sou **Desenvolvedor de Software na Include Sistemas**, com formação em **Análise e Desenvolvimento de Sistemas pela Fatec Jales**.
 
-Atuo no desenvolvimento de **aplicações web, APIs REST, sistemas SaaS e integrações**, participando de todo o ciclo da solução: estruturação do backend, modelagem de dados, regras de negócio, frontend, integrações externas e deploy.
+Atuo no desenvolvimento Full Stack, com foco em Backend, APIs REST, sistemas de gestão empresarial, integrações e produtos SaaS.
 
-Tenho interesse em projetos que envolvam sistemas reais, produtos em produção e desafios relacionados a arquitetura, performance, segurança e escalabilidade.
+Tenho experiência no desenvolvimento de soluções completas, desde a modelagem de dados e implementação de regras de negócio até a publicação e manutenção de aplicações em produção.
 
----
-
-## Experiência prática
-
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-### Backend e APIs
-
-Experiência no desenvolvimento e integração de serviços backend para aplicações web e sistemas SaaS.
-
-**Atuação**
-
-- Desenvolvimento de APIs REST
-- Backend com C#, .NET e Node.js
-- Autenticação e autorização
-- Regras de negócio
-- Integrações com APIs externas
-
-</td>
-
-<td width="50%" valign="top">
-
-### Banco de dados e arquitetura
-
-Atuação na estruturação de dados e organização de aplicações voltadas para sistemas reais.
-
-**Atuação**
-
-- Modelagem de banco de dados
-- PostgreSQL e Supabase
-- Prisma ORM
-- Estruturação de sistemas SaaS
-- Organização e manutenção de aplicações
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### Integrações e automações
-
-Implementação de integrações responsáveis por conectar aplicações a serviços externos e automatizar processos.
-
-**Atuação**
-
-- Integrações com meios de pagamento
-- Integrações com WhatsApp
-- Notificações
-- Automações de processos
-- Integração com serviços externos
-
-</td>
-
-<td width="50%" valign="top">
-
-### Frontend e infraestrutura
-
-Experiência no desenvolvimento de interfaces e na publicação e manutenção de aplicações.
-
-**Atuação**
-
-- Frontend com React e Next.js
-- Dashboards administrativos
-- TypeScript e JavaScript
-- Containerização com Docker
-- Deploy em servidores VPS
-
-</td>
-
-</tr>
-</table>
+- Desenvolvimento Backend e Full Stack.
+- Arquitetura de software e APIs REST.
+- Sistemas de gestão empresarial e produtos SaaS.
+- Integrações, automações e infraestrutura.
+- Criador da plataforma BarberFlow.
 
 ---
 
@@ -130,95 +45,119 @@ Experiência no desenvolvimento de interfaces e na publicação e manutenção d
 
 <div align="center">
 
-<img
-  src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,ts,react,nextjs,postgres,prisma,docker,git,github,supabase,js,html,css,tailwind&perline=8"
-  alt="Tecnologias utilizadas"
-/>
+| Backend | Frontend |
+| :---: | :---: |
+| <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,ts,js&theme=dark"/> | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark"/> |
+| **Banco de dados** | **Infraestrutura** |
+| <img src="https://skillicons.dev/icons?i=postgres,prisma,supabase&theme=dark"/> | <img src="https://skillicons.dev/icons?i=docker,linux,nginx,vercel&theme=dark"/> |
+| **Ferramentas** | **Versionamento** |
+| <img src="https://skillicons.dev/icons?i=visualstudio,vscode,postman,figma&theme=dark"/> | <img src="https://skillicons.dev/icons?i=git,github&theme=dark"/> |
 
 </div>
 
 ---
 
+## Experiência profissional
+
+### Include Sistemas — Desenvolvedor de Software
+
+Atuo no desenvolvimento e evolução de sistemas de gestão empresarial, trabalhando com aplicações desktop e web, integrações e soluções utilizadas em produção.
+
+**Principais atividades:**
+
+- Desenvolvimento de funcionalidades e regras de negócio.
+- Desenvolvimento e integração de APIs REST.
+- Integrações fiscais e serviços externos.
+- Modelagem e manutenção de bancos de dados.
+- Desenvolvimento de novos produtos e soluções.
+- Manutenção, otimização e evolução de sistemas.
+- Investigação e resolução de problemas em produção.
+
+**Tecnologias:** `C#` `.NET` `PostgreSQL` `SQL` `REST APIs` `Git`
+
+---
+
 ## Projetos em destaque
-
-<table>
-<tr>
-
-<td width="50%" valign="top">
 
 ### BarberFlow
 
-Plataforma **SaaS para gestão de barbearias**, desenvolvida para centralizar agendamentos, clientes, profissionais, serviços, horários e gestão financeira.
+<img src="https://img.shields.io/badge/Projeto_Autoral-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/SaaS-0F172A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Em_produção-15803D?style=flat-square"/>
 
-O projeto foi pensado para funcionar em ambiente real de produção, com foco em organização, automação e experiência do usuário.
+Plataforma SaaS para gestão e automação de barbearias, desenvolvida para centralizar agendamentos, operações administrativas, gestão financeira e relacionamento com clientes.
 
-**Principais recursos**
+O projeto envolve desenvolvimento Full Stack, arquitetura de software, integrações, automações e infraestrutura.
 
-- Agendamento online
-- Gestão de clientes e profissionais
-- Controle de horários e indisponibilidades
-- Notificações e lembretes
-- Gestão financeira
-- Relatórios e indicadores
-- Integrações externas
-
-**Tecnologias**
-
-`React` `TypeScript` `Node.js` `Prisma` `PostgreSQL` `Docker`
-
-<br/>
-
-<a href="https://appbarberflow.com.br">
-  <img
-    src="https://img.shields.io/badge/Acessar_projeto-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"
-    alt="Acessar BarberFlow"
-  />
-</a>
-
-</td>
-
+<table>
+<tr>
 <td width="50%" valign="top">
 
-### SIC
+**Gestão e operações**
 
-API para gerenciamento de **produtos, categorias e clientes**, desenvolvida com **C# e .NET 8**.
+- Agendamentos online
+- Gestão de clientes e profissionais
+- Controle financeiro
+- Gestão de serviços
+- Relatórios e indicadores
+- Lista de espera
+- Avaliações de clientes
 
-O projeto utiliza conceitos de arquitetura, organização de domínio, documentação de endpoints e testes automatizados.
+</td>
+<td width="50%" valign="top">
 
-**Principais pontos**
+**Automações e integrações**
 
-- Estrutura organizada por domínio
-- API REST
-- Entity Framework Core
-- Documentação com Swagger
-- Testes automatizados
+- Integração com WhatsApp
+- Campanhas automatizadas
+- Notificações e lembretes
+- Google Calendar
+- Aplicações web e mobile
+- Autenticação e controle de acesso
+- Infraestrutura própria
+
+</td>
+</tr>
+</table>
 
 **Tecnologias**
 
-`C#` `.NET 8` `Entity Framework Core` `Swagger` `xUnit`
+<img src="https://skillicons.dev/icons?i=react,ts,nodejs,postgres,prisma,docker,linux,nginx&theme=dark" alt="Stack BarberFlow"/>
+
+<br/><br/>
+
+<a href="https://appbarberflow.com.br">
+  <img src="https://img.shields.io/badge/Acessar_BarberFlow-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar BarberFlow"/>
+</a>
+
+---
+
+### Outros projetos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### SIC — API REST
+
+API para gerenciamento de produtos, categorias e clientes, desenvolvida com organização de domínio, documentação de endpoints e testes automatizados.
+
+**Tecnologias**
+
+`C#` `.NET 8` `EF Core` `Swagger` `xUnit`
 
 <br/>
 
 <a href="https://github.com/Adryan-Francisco/SIC">
-  <img
-    src="https://img.shields.io/badge/Ver_repositório-1D4ED8?style=for-the-badge&logo=github&logoColor=white"
-    alt="Ver SIC"
-  />
+  <img src="https://img.shields.io/badge/Repositório-0F172A?style=flat-square&logo=github&logoColor=white" alt="Repositório SIC"/>
 </a>
 
 </td>
-
-</tr>
-
-<tr>
-
 <td width="50%" valign="top">
 
 ### Controle de Estoque
 
-Sistema web para gerenciamento de produtos, entradas, saídas e acompanhamento de estoque.
-
-Permite organizar movimentações de produtos e visualizar informações importantes da operação.
+Sistema web para gerenciamento de produtos, controle de entradas, saídas e movimentações de estoque.
 
 **Tecnologias**
 
@@ -227,21 +166,17 @@ Permite organizar movimentações de produtos e visualizar informações importa
 <br/>
 
 <a href="https://github.com/Adryan-Francisco/controle-estoque">
-  <img
-    src="https://img.shields.io/badge/Ver_repositório-2563EB?style=for-the-badge&logo=github&logoColor=white"
-    alt="Ver Controle de Estoque"
-  />
+  <img src="https://img.shields.io/badge/Repositório-0F172A?style=flat-square&logo=github&logoColor=white" alt="Repositório Controle de Estoque"/>
 </a>
 
 </td>
-
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### Controle de Imóveis Rurais
 
-Aplicação web para **cadastro, consulta e organização de propriedades rurais**.
-
-O sistema centraliza informações das propriedades em uma interface simples e de fácil utilização.
+Aplicação web para cadastro, consulta e gerenciamento de propriedades rurais, centralizando informações em uma única plataforma.
 
 **Tecnologias**
 
@@ -250,102 +185,105 @@ O sistema centraliza informações das propriedades em uma interface simples e d
 <br/>
 
 <a href="https://github.com/Adryan-Francisco/controle-imoveis-react">
-  <img
-    src="https://img.shields.io/badge/Ver_repositório-0F172A?style=for-the-badge&logo=github&logoColor=white"
-    alt="Ver Controle de Imóveis Rurais"
-  />
+  <img src="https://img.shields.io/badge/Repositório-0F172A?style=flat-square&logo=github&logoColor=white" alt="Repositório Controle de Imóveis"/>
 </a>
 
 </td>
+<td width="50%" valign="top">
 
+### Portfólio profissional
+
+Espaço dedicado à apresentação dos meus projetos, experiências profissionais, competências técnicas e trajetória no desenvolvimento de software.
+
+<br/>
+
+<a href="https://portfolio-adryanf.vercel.app/">
+  <img src="https://img.shields.io/badge/Acessar_portfólio-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Acessar Portfólio"/>
+</a>
+
+</td>
 </tr>
 </table>
 
 ---
 
-## Contribuições em ação
+## Competências técnicas
 
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif"
-    alt="Animação de contribuições do GitHub"
-    width="100%"
-  />
-</p>
+| Área | Conhecimentos |
+|---|---|
+| Backend | C#, .NET, Node.js e APIs REST |
+| Frontend | React, Next.js e TypeScript |
+| Arquitetura | DDD, arquitetura em camadas e injeção de dependências |
+| Banco de dados | PostgreSQL, SQL, Entity Framework Core e Prisma |
+| Infraestrutura | Docker, Linux, Nginx e servidores VPS |
+| Integrações | APIs externas, WhatsApp, serviços fiscais e webhooks |
+| Segurança | Autenticação, autorização e controle de acesso |
+| Testes | Testes automatizados e xUnit |
+| Versionamento | Git e GitHub |
 
 ---
 
-## Formação
+## Formação acadêmica
+
+### Fatec Jales — Faculdade de Tecnologia
 
 **Análise e Desenvolvimento de Sistemas**
 
-Em formação, com foco em desenvolvimento de software, arquitetura, banco de dados, APIs e aplicações web.
+<img src="https://img.shields.io/badge/Graduação-Concluída-15803D?style=flat-square"/>
+<img src="https://img.shields.io/badge/2026-2563EB?style=flat-square"/>
+
+Formação superior voltada ao desenvolvimento de software, engenharia de software, arquitetura de sistemas, banco de dados e tecnologias aplicadas ao mercado.
 
 ---
 
-## Oportunidades
+## Interesses profissionais
 
-Tenho interesse em oportunidades nas áreas de:
-
-- **Desenvolvimento Full Stack**
-- **Desenvolvimento Backend**
-- **C# / .NET**
-- **Node.js**
-- **React / TypeScript**
-- **APIs e sistemas web**
-
-Busco ambientes onde eu possa contribuir com projetos reais, evoluir tecnicamente e aprofundar meus conhecimentos em backend, arquitetura, banco de dados e desenvolvimento de produtos.
+- Arquitetura de software.
+- Desenvolvimento Backend e Full Stack.
+- Performance e escalabilidade.
+- Segurança de aplicações.
+- Inteligência artificial aplicada a sistemas.
+- Desenvolvimento e evolução de produtos SaaS.
+- Automação de processos e integrações.
 
 ---
 
-## Contato e portfólio
+## GitHub
 
 <div align="center">
 
-<p>
-<strong>Aberto a oportunidades profissionais, projetos e novas conexões.</strong>
-</p>
-
-<p>
-Confira também meus principais projetos, experiências e habilidades.
-</p>
-
-<br/>
-
-<a href="mailto:adryanfrancisco62@gmail.com">
-  <img
-    src="https://img.shields.io/badge/Entrar_em_contato-2563EB?style=for-the-badge&logo=gmail&logoColor=white"
-    alt="Enviar email"
-  />
+<a href="https://github.com/Adryan-Francisco?tab=repositories">
+  <img src="https://img.shields.io/badge/Explorar_repositórios-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios"/>
 </a>
 
-<a href="https://www.linkedin.com/in/adryan-francisco">
-  <img
-    src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white"
-    alt="LinkedIn"
-  />
-</a>
-
-<a href="https://portfolio-adryanf.vercel.app/">
-  <img
-    src="https://img.shields.io/badge/Acessar_portfólio-2563EB?style=for-the-badge&logo=vercel&logoColor=white"
-    alt="Acessar portfólio"
-  />
-</a>
-
-<a href="https://github.com/Adryan-Francisco/Portfolio">
-  <img
-    src="https://img.shields.io/badge/Ver_repositório-0F172A?style=for-the-badge&logo=github&logoColor=white"
-    alt="Repositório do portfólio"
-  />
+<a href="https://github.com/Adryan-Francisco?tab=overview">
+  <img src="https://img.shields.io/badge/Contribuições-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Contribuições"/>
 </a>
 
 </div>
 
+---
+
+<div align="center">
+
+### Desenvolvendo soluções para problemas reais.
+
+**Software Developer · Full Stack & Backend**
+
 <br/>
 
-<img
-  width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:000000,45:0F172A,100:2563EB&section=footer"
-  alt="Rodapé"
-/>
+<a href="https://www.linkedin.com/in/adryan-francisco">
+  LinkedIn
+</a>
+&nbsp;·&nbsp;
+<a href="https://portfolio-adryanf.vercel.app/">
+  Portfólio
+</a>
+&nbsp;·&nbsp;
+<a href="mailto:adryanfrancisco62@gmail.com">
+  Email
+</a>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:020617,50:0F172A,100:2563EB&section=footer" alt="Rodapé"/>
